@@ -1,0 +1,6 @@
+{
+  "name": "Queens Hair place",
+  "description": "An ultra-premium interactive landing page for Queens Hair place, a luxury Nigerian hair brand featuring AI consultations, glueless wig catalogs, and personalized styling services.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
